@@ -81,7 +81,7 @@ class AutoEditEngine(private val context: Context) {
                     fx.add(Contrast(0.10f))
                     val bmp = TacticalOverlayFactory.createBadgeOverlay(seg.label, index, verticalTikTok)
                     val overlay = BitmapOverlay.createStaticBitmapOverlay(bmp, StaticOverlaySettings.Builder().build())
-                    fx.add(OverlayEffect(ImmutableList.of(overlay)))
+                    fx.add(OverlayEffect(listOf<androidx.media3.effect.TextureOverlay>(overlay)))
                 }
             }
 
