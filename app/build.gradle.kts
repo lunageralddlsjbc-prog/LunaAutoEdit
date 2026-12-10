@@ -4,7 +4,7 @@ plugins {
 }
 android {
     namespace = "com.luna.autoedit"
-    compileSdk = 35
+    compileSdk = 36
     defaultConfig {
         applicationId = "com.luna.autoedit"
         minSdk = 26
